@@ -1,0 +1,726 @@
+# Tunnel Ledger: all guides
+
+# IPVanish VPN for Windows: plans, setup and what the app includes
+
+URL: https://ip-vanish.github.io/index.html
+Updated: 2026-11-07
+
+IPVanish VPN is a paid VPN service with a Windows app for Windows 11, Windows 10 and ARM64 Copilot+ PCs. This manual explains the three plans, the price after the first term, the setup steps and the refund rules, using only what the vendor publishes.
+
+## Key facts
+
+- Checked: 2026-11-07
+- Windows: 11, 10, ARM64 Copilot+ (beta)
+- Plans: Essential, Complete, Advanced
+- From: $2.19 a month, 2 year Essential
+- Devices: No connection limit
+- Refund: 30 days, yearly and 2 year plans
+- Free trial: Android and iOS only
+
+IPVanish VPN is a subscription VPN whose Windows app runs on Windows 11, Windows 10 and ARM64 Copilot+ PCs, with WireGuard, OpenVPN and IKEv2, a kill switch and no limit on connected devices. Plans start at $2.19 a month on a 2 year Essential term, then renew yearly at a higher price. Yearly and 2 year plans can be refunded within 30 days; monthly plans are not covered.
+
+> One account covers every device you own.
+Check the renewal price before you pick the term.
+
+## What the Windows app does
+
+The IPVanish VPN app for Windows encrypts your traffic and sends it through one of the vendor's servers, so websites see the server's address instead of yours. On 7 November 2026 the vendor listed more than 3,650 servers in over 150 locations, with about 56,000 shared IP addresses that many subscribers use at once.
+The Windows app is built for Windows 11 and Windows 10, and the vendor says it is compatible with Copilot+ PCs and other ARM64 devices; the ARM64 installer is offered as a beta. You choose WireGuard, OpenVPN or IKEv2 as the protocol, and the program uses AES 256 encryption, with AES 128 when the Scramble option is on. Our [full IPVanish review](review.html) weighs these features against the limits.
+- Kill switch that can leave chosen apps online
+- Split tunneling by app and by domain
+- Double Hop through two servers
+- Threat Protection that blocks ads, trackers and known malicious sites
+- Automatic Startup on boot or on an untrusted network
+- IPv6 leak protection and LAN Blocking
+
+## Pages in this manual
+
+- Review: What the app and each plan do, the limits the vendor leaves out, and a score.
+- Pricing: Introductory and renewal prices for all nine plan and term combinations.
+- Windows setup: Account, installer, login, first connection, kill switch and protocol choice.
+- Refund and cancel: Who gets money back, where to cancel and how long the refund takes.
+- Connection problems: Why the VPN drops or will not connect, and what to change.
+- Alternatives: Other paid VPNs and the points to compare before you switch.
+
+## The three plans in brief
+
+Every plan includes the VPN, Threat Protection, 24/7 live chat, unlimited devices and eSIM data. The higher plans add security products that are not VPN features at all, which is the main reason to pay more. The [IPVanish pricing breakdown](pricing.html) lists every term and the renewal rates.
+| Plan | 2 year price | Adds |
+|---|---|---|
+| Essential | $2.19 a month ($52.56) | VPN, Threat Protection, 3 GB eSIM data, live chat |
+| Complete | $2.79 a month ($66.96) | Antivirus, phone support |
+| Advanced | $3.29 a month ($78.96) | 1 TB Livedrive cloud storage, Secure Browser, 5 GB eSIM data |
+
+## What to know before you pay
+
+There is no free trial on Windows. The vendor offers a trial only through the Android and iOS app stores, and on desktop the 30 day money back guarantee serves the same purpose, but only for yearly and 2 year plans. A monthly plan cancelled in the Control Panel does not trigger a refund. The [refund and cancellation guide](refund-cancel.html) has the exact steps.
+Introductory prices apply to the first term only. After that, yearly and 2 year plans renew every 12 months at the full yearly rate, which is several times the first year cost. If you are still choosing a provider, the [IPVanish alternatives](alternatives.html) page lists what to compare.
+
+## Where to start
+
+If you already know you want it, the [IPVanish download page](download.html) explains what you get, which installer to pick and how the licence works, then sends you to the vendor. If you have an account and only need the app running, follow the [Windows setup steps](setup-windows.html).
+
+
+## FAQ
+
+**Is IPVanish free on Windows?**
+
+No. The Windows app needs a paid subscription to connect. The vendor offers a free trial only through the Android and iOS app stores; on Windows the 30 day money back guarantee on yearly and 2 year plans is the way to try it.
+
+**How many devices can I use with one IPVanish account?**
+
+There is no limit. The vendor states that it does not meter simultaneous connections or app installations, so one subscription covers every device you own, including those behind a router running the VPN.
+
+**Does IPVanish work on Windows on ARM?**
+
+Yes. The vendor says the app is compatible with Copilot+ PCs and other ARM64 Windows devices. On 7 November 2026 the ARM64 installer was labelled as a beta on the Windows download page.
+
+**Who owns IPVanish?**
+
+IPVanish is a Ziff Davis company, according to the footer of the vendor's website. Ziff Davis also owns some of the publications quoted on the vendor's review section, which the vendor discloses next to those quotes.
+
+**Which protocols does the Windows app support?**
+
+WireGuard, OpenVPN and IKEv2. The vendor lists ports 443 and 1194 for OpenVPN and port 3074 for the Scramble option, with AES 256 encryption, or AES 128 when Scramble is used.
+
+## Sources
+
+- [IPVanish: Windows VPN app page and specs](https://www.ipvanish.com/vpn-setup/windows/)
+- [IPVanish: plans and pricing](https://www.ipvanish.com/pricing/)
+- [IPVanish: home page and FAQ](https://www.ipvanish.com/)
+- [IPVanish: money back guarantee terms](https://www.ipvanish.com/money-back-guarantee/)
+
+
+---
+
+# IPVanish review for Windows: unlimited devices, a cheap first term and a steep renewal
+
+URL: https://ip-vanish.github.io/review.html
+Updated: 2026-11-07
+
+This IPVanish review looks at the Windows app and the three plans as the vendor documents them: the VPN features, the extras in Complete and Advanced, and the limits the sales pages say little about. It is based on the vendor's published pages, not on speed tests.
+
+## Key facts
+
+- Score: 7.4 / 10
+- Checked: 2026-11-07
+- Network: 3,650+ servers, 150+ locations
+- Devices: Unlimited
+- Protocols: WireGuard, OpenVPN, IKEv2
+- Renewal: From $99.99 a year
+- Refund: 30 days, not monthly plans
+
+This IPVanish review scores the service 7.4 out of 10. The Windows app has the features most people look for, including WireGuard, a kill switch, split tunneling and Double Hop, and it allows unlimited devices on one account. Against it: no Windows trial, no refund on monthly plans, and yearly renewal at $99.99 or more after a cheap first term.
+
+## Verdict (7.4/10)
+
+IPVanish VPN suits a household with many devices that wants one account and a complete Windows app, and the 2 year Essential plan is good value for its first term. Budget for the renewal from the start, buy a yearly or 2 year plan if you want the refund window, and choose Complete or Advanced only if you need antivirus or 1 TB of cloud storage.
+
+## What you are buying
+
+IPVanish VPN is a subscription VPN service owned by Ziff Davis. The Windows app is the subject of this IPVanish review because it is the vendor's own landing page for this site, but one account also works on macOS, Linux, Android, iOS, Chrome OS, Fire TV, Apple TV and routers. The vendor does not meter connections, so every device in a household can be connected at once.
+Since late 2026 the service is sold as three plans. Essential is the VPN with Threat Protection and eSIM data. Complete adds an antivirus and phone support. Advanced adds 1 TB of Livedrive cloud storage and backup, the Secure Browser and more eSIM data. The [IPVanish pricing page](pricing.html) on this site lists all nine price points.
+
+## VPN features in the Windows app
+
+- Kill switch: Cuts all internet traffic if the VPN drops. On Windows you can let chosen apps stay online.
+- Split tunneling: Send chosen apps, or chosen websites by domain, outside the VPN.
+- Double Hop: Routes traffic through two servers in different locations for a second layer of encryption.
+- Threat Protection: DNS level blocking of ads, trackers and known malicious sites, on every plan.
+- Automatic Startup: Connects when Windows starts or when it joins a network you have not marked as trusted.
+- LAN Blocking: Stops other devices on a shared network from reaching your PC.
+The app also offers Default Location, which picks a server based on distance, network conditions and load, plus IPv6 leak protection that forces traffic over IPv4 and DNS leak protection that is on by default. A SOCKS5 proxy is included for cases where speed matters more than encryption; the vendor is clear that the proxy does not encrypt traffic.
+
+## Network and privacy claims
+
+The vendor lists more than 3,650 servers in over 150 locations and about 56,000 shared IP addresses. The network is a mix of RAM only servers and servers with hard drives, so not every server you connect to is RAM only; the app labels physical and virtual locations, which tells you where a server really sits.
+On logging, the vendor says it keeps no record of user activity, that the policy has been checked by independent third party audits, and that it publishes transparency reports. This review did not read the audit reports themselves, so treat the no logs claim as the vendor's statement backed by audits it cites.
+
+## Complete and Advanced: worth the extra?
+
+Complete adds an antivirus with real time and scheduled scans, page level anti malware and background process monitoring, plus phone support. If you already run Microsoft Defender or another security suite, that is a second product doing a similar job. Advanced adds Livedrive with 1 TB of cloud backup and file syncing, ransomware protection, and the Secure Browser, which opens risky links in an isolated remote browser that is wiped when closed.
+On a 2 year term the step from Essential to Advanced is $1.10 a month, which is cheap for 1 TB of backup. At renewal the gap widens to $30 a year ($99.99 against $129.99). Buy the higher plans for the extras, not for a better VPN: the VPN itself is the same on all three.
+
+## Pros and cons
+
+Pros:
+- Unlimited simultaneous devices on every plan
+- WireGuard, OpenVPN and IKEv2 on Windows, with Scramble obfuscation
+- Kill switch with per app exceptions on Windows
+- Split tunneling by app and by domain
+- Native ARM64 build for Copilot+ PCs (beta)
+- Many payment methods, including PayPal, Google Pay, Apple Pay and Amazon Pay
+Cons:
+- No free trial on Windows
+- Monthly plans are not covered by the 30 day refund
+- Renewal is $99.99 to $129.99 a year after a cheap first term
+- Two vendor pages give different renewal prices for Complete
+- Dedicated IP is an extra whose price is shown only at checkout
+- Not all servers are RAM only
+
+## If you decide to try it
+
+Buy a yearly or 2 year plan so the refund window applies, then install the app and test the services you care about within the first 30 days. The [Windows setup guide](setup-windows.html) covers installation and the settings worth changing, and the [IPVanish download page](download.html) explains which installer to choose. If the VPN keeps dropping, read [fixing IPVanish connection problems](connection-problems.html) before asking for a refund, and if it does not suit you, compare the [IPVanish alternatives](alternatives.html).
+
+
+## FAQ
+
+**Is IPVanish a good VPN for Windows?**
+
+It covers what most people need on Windows: WireGuard, a kill switch with app exceptions, split tunneling, Double Hop and no device limit. The weak points are commercial: no Windows trial, no refund on monthly plans and a large price rise at renewal.
+
+**Does IPVanish keep logs?**
+
+The vendor states that it records no user activity, that independent third party audits have checked this, and that it publishes transparency reports. Those are the vendor's claims; read the audit summary in its Trust Center if this is your deciding factor.
+
+**Is IPVanish good for streaming?**
+
+The vendor says the service gives IP address and location privacy on most major streaming platforms and offers apps for Fire TV, Apple TV and Android TV. It does not publish a list of services that are guaranteed to work, so use the 30 day refund window to check yours.
+
+**What is the difference between Essential and Advanced?**
+
+The VPN is the same. Advanced adds an antivirus, phone support, 1 TB of Livedrive cloud backup and storage, ransomware protection, the Secure Browser and 2 GB of extra eSIM data. On renewal Advanced costs $129.99 a year against $99.99 for Essential.
+
+**Is the IPVanish Secure Browser part of the VPN?**
+
+No. It is a separate remote browser that opens sites in an isolated session and deletes it when closed. It comes only with the Advanced plan.
+
+## Sources
+
+- [IPVanish: Windows VPN app features and specs](https://www.ipvanish.com/vpn-setup/windows/)
+- [IPVanish: VPN features overview](https://www.ipvanish.com/vpn-features/)
+- [IPVanish: plans and pricing comparison](https://www.ipvanish.com/pricing/)
+- [IPVanish: Double Hop VPN](https://www.ipvanish.com/vpn-features/double-hop-vpn/)
+- [IPVanish: subscription renewal prices](https://www.ipvanish.com/renewal-price/)
+
+
+---
+
+# IPVanish pricing: first term prices, renewal rates and what each plan adds
+
+URL: https://ip-vanish.github.io/pricing.html
+Updated: 2026-11-07
+
+IPVanish pricing has three plans on three terms, and the price you see first is an introductory rate. This page lists every price shown on ipvanish.com on 7 November 2026, what each plan adds, and what you will pay after the first term.
+
+## Key facts
+
+- Checked: 2026-11-07
+- Cheapest: $2.19 a month, 2 year Essential
+- Monthly: $14.99, $15.99, $17.99
+- Renewal: $99.99 to $129.99 a year
+- Billing: Auto renews, yearly after term 1
+- Refund: 30 days, yearly and 2 year
+
+IPVanish pricing starts at $2.19 a month for the Essential plan on a 2 year term ($52.56 up front), $3.89 a month on a yearly term and $14.99 on a monthly term. After the first term, yearly and 2 year plans renew every 12 months at $99.99 for Essential, $109.99 for Complete and $129.99 for Advanced, according to the vendor's pricing FAQ. Only yearly and 2 year plans carry the 30 day refund.
+
+## All plans and terms
+
+These are the IPVanish prices displayed in US dollars on the vendor's pricing page on 7 November 2026, during a Black Friday sale announced on its home page. Sale prices change, so confirm the figure on the checkout page before you pay. Taxes are added on top, based on your billing location.
+| Plan and term | First term | Per month | Renews at |
+|---|---|---|---|
+| Essential, 2 year | $52.56 | $2.19 | $99.99 a year |
+| Complete, 2 year | $66.96 | $2.79 | $109.99 a year (see note) |
+| Advanced, 2 year | $78.96 | $3.29 | $129.99 a year |
+| Essential, yearly | $46.68 | $3.89 | $99.99 a year |
+| Complete, yearly | $57.48 | $4.79 | $109.99 a year (see note) |
+| Advanced, yearly | $64.68 | $5.39 | $129.99 a year |
+| Essential, monthly | $14.99 | $14.99 | $14.99 a month |
+| Complete, monthly | $15.99 | $15.99 | $15.99 a month |
+| Advanced, monthly | $17.99 | $17.99 | $17.99 a month |
+Note on Complete: the pricing FAQ says Complete renews at $109.99 a year, but the separate renewal price page lists $57.48 a year for the yearly plan and $66.96 a year for the 2 year plan, which match the first term prices. The vendor's own pages disagree, so assume $109.99 and check the renewal date email.
+
+## What each plan adds
+
+The VPN is identical on every plan. You pay more for security products that sit next to it.
+| Included | Essential | Complete | Advanced |
+|---|---|---|---|
+| VPN, unlimited devices, no logs policy | Yes | Yes | Yes |
+| Threat Protection (ads, trackers, malicious sites) | Yes | Yes | Yes |
+| Double Hop, split tunneling, obfuscation, SOCKS5 | Yes | Yes | Yes |
+| eSIM data | 3 GB | 3 GB | 5 GB |
+| Live chat 24/7 | Yes | Yes | Yes |
+| Phone support | No | Yes | Yes |
+| Antivirus with real time and scheduled scans | No | Yes | Yes |
+| Secure Browser | No | No | Yes |
+| Livedrive cloud backup and storage | No | No | 1 TB |
+| Ransomware protection | No | No | Yes |
+| Dedicated IP | Extra at checkout | Extra at checkout | Extra at checkout |
+
+## What it really costs over three years
+
+Because the introductory rate covers only the first term, the cheapest looking option is not always the cheapest over time. For Essential, a 2 year plan costs $52.56 and then $99.99 for the third year, $152.55 in total. A yearly plan costs $46.68, then $99.99 for each of the next two years, $246.66 in total. Paying monthly for three years at $14.99 comes to $539.64.
+If you only need a VPN for a trip or a few weeks, a single month at $14.99 is cheaper than any long term, but it has no money back guarantee. For anything longer than about four months, a yearly or 2 year plan costs less and keeps the 30 day refund. The [IPVanish refund and cancellation guide](refund-cancel.html) explains how to stop the renewal so you are not charged the full yearly rate by surprise.
+
+## Billing rules
+
+- Every plan is a subscription that renews automatically; there is no one time or lifetime licence.
+- Monthly plans bill every 30 days; yearly plans every 12 months.
+- 2 year plans switch to yearly billing once the first 2 years end.
+- Renewals are charged in the currency of your first payment.
+- The vendor may change fees with prior notice and says it emails you before you are charged a new price.
+- Payment methods: Visa, Discover, American Express, Mastercard, Union Pay, Diners Club, PayPal, Google Pay, Apple Pay and Amazon Pay.
+
+## Discounts and coupons
+
+The vendor says promotional rates appear on its pricing and home pages from time to time, and that new and former customers without an active promotion can check its coupons page. This site does not publish coupon codes; the price you see on ipvanish.com at checkout is the one that counts. The vendor does not publish a free Windows trial; its free trial is available only through the Android and iOS app stores.
+
+## Which plan to buy
+
+Most people need only Essential on a 2 year term: it has the full VPN and the lowest total cost. Pick Advanced if you would otherwise pay for 1 TB of cloud backup, since it adds $26.40 over the first two years. Complete makes sense only if you want the vendor's antivirus and phone support. The [IPVanish review](review.html) covers the extras in more detail, and the [IPVanish alternatives](alternatives.html) page lists other paid VPNs to price against. When you have chosen, the [IPVanish download page](download.html) takes you to the vendor.
+
+
+## FAQ
+
+**How much does IPVanish cost per month?**
+
+On 7 November 2026 Essential cost $2.19 a month on a 2 year term, $3.89 a month on a yearly term and $14.99 on a monthly plan. Complete and Advanced cost more. The long term prices are paid up front, not monthly.
+
+**How much does IPVanish cost after the first year?**
+
+According to the vendor's pricing FAQ, yearly and 2 year plans renew every 12 months at $99.99 for Essential, $109.99 for Complete and $129.99 for Advanced. Monthly plans keep renewing at $14.99, $15.99 or $17.99.
+
+**Is there a one time payment option?**
+
+No. All plans are subscriptions that renew automatically. You can turn off renewal in your account, but there is no lifetime licence.
+
+**Does IPVanish have a free trial?**
+
+The vendor offers a free trial only through the Android and iOS app stores. On Windows the alternative is the 30 day money back guarantee on yearly and 2 year plans.
+
+**Do prices include tax?**
+
+No. The vendor states that prices exclude applicable taxes, which are added based on your billing location.
+
+**Can I add a dedicated IP?**
+
+Yes, as an extra at checkout on any plan. The pricing page does not show the dedicated IP price before checkout.
+
+## Sources
+
+- [IPVanish: plans and pricing with FAQ](https://www.ipvanish.com/pricing/)
+- [IPVanish: subscription renewal price table](https://www.ipvanish.com/renewal-price/)
+- [IPVanish: money back guarantee terms](https://www.ipvanish.com/money-back-guarantee/)
+- [IPVanish: home page with plan FAQ](https://www.ipvanish.com/)
+
+
+---
+
+# IPVanish download for Windows: which installer, what it needs and how the licence works
+
+URL: https://ip-vanish.github.io/download.html
+Updated: 2026-11-07
+
+The IPVanish download for Windows is free, but the app needs a paid account to connect. Here is what the installer covers, which build to choose for an Intel, AMD or ARM64 PC, and the five steps from purchase to first connection.
+
+## Key facts
+
+- Checked: 2026-11-07
+- Windows: 11 and 10
+- ARM64: Copilot+ PCs, beta build
+- Version: Not published on the page
+- Installer size: Not published
+- Licence: Paid subscription, unlimited devices
+
+Download IPVanish for Windows from the vendor's Windows page: there is a standard installer for Windows 11 and 10 and a beta build for ARM64 Copilot+ PCs. The download itself is free, but the app connects only after you sign in with a paid account. Yearly and 2 year plans can be refunded within 30 days.
+
+## What you get
+
+The IPVanish download is the full Windows app: WireGuard, OpenVPN and IKEv2, the kill switch, split tunneling, Double Hop, Threat Protection, Automatic Startup and LAN Blocking. One account works on as many devices as you like, so you can install the same download on every PC in the house.
+The vendor does not print a version number or installer size on its Windows page, so this guide does not quote one. The app updates itself after installation; check the version in the app if you need it.
+
+## Pick the right installer
+
+| Your PC | Installer | Notes |
+|---|---|---|
+| Intel or AMD, Windows 11 or 10 | Download Windows VPN App | Standard build |
+| Snapdragon or other ARM64, Copilot+ PC | ARM64 Beta for CoPilot+ PCs | Linked under the main button; labelled beta |
+| Older Windows, or no app wanted | Manual WireGuard, OpenVPN or IKEv2 setup | Vendor guides for Windows 10 |
+
+## Licence and trial terms
+
+- No free Windows trial; the vendor's trial is on Android and iOS only.
+- Subscriptions renew automatically; see the [IPVanish price list](pricing.html) for renewal rates.
+- 30 day money back guarantee on yearly and 2 year plans, refunded within three business days when you cancel in the Control Panel.
+- Monthly plans need a support request and are not covered by the guarantee; the [refund and cancel guide](refund-cancel.html) has the details.
+
+## Install in five steps
+
+1. Choose a plan: Pick Essential, Complete or Advanced on ipvanish.com and create your account. A yearly or 2 year term keeps the refund window open.
+2. Download the installer: On the Windows page, use Download Windows VPN App, or the ARM64 beta link if your PC has an ARM processor.
+3. Run the setup file: Open the downloaded file and allow it to make changes. Windows installs the app and its network driver.
+4. Log in: Open the app and sign in with the email and password from your account.
+5. Connect: Press connect to use the best available server, or pick a location from the list. Then switch on the kill switch in Settings.
+The [Windows setup guide](setup-windows.html) goes further: protocol choice, kill switch exceptions, split tunneling and Automatic Startup. If the app installs but will not connect, see [IPVanish connection problems](connection-problems.html).
+
+
+## FAQ
+
+**Is the IPVanish download free?**
+
+The installer is free to download from the vendor, but the app cannot connect to a server without a paid subscription. There is no free Windows tier.
+
+**Where can I download IPVanish safely?**
+
+Only from ipvanish.com. This site links to the vendor's own Windows page and never to third party download sites or modified copies, which can carry malware.
+
+**Does the IPVanish app run on Windows 7 or 8?**
+
+The vendor lists Windows 11 and Windows 10 for the app. For other versions it offers manual WireGuard, OpenVPN and IKEv2 setup guides, written for Windows 10.
+
+**Is there an IPVanish app for ARM laptops?**
+
+Yes. The vendor offers an ARM64 build for Copilot+ PCs and other ARM64 Windows devices. On 7 November 2026 it was labelled as a beta.
+
+**How many PCs can I install it on?**
+
+As many as you like. The vendor does not meter installations or simultaneous connections on any plan.
+
+## Sources
+
+- [IPVanish: Windows VPN app download and specs](https://www.ipvanish.com/vpn-setup/windows/)
+- [IPVanish: VPN setup guides for all devices](https://www.ipvanish.com/vpn-setup/)
+- [IPVanish: money back guarantee terms](https://www.ipvanish.com/money-back-guarantee/)
+
+
+---
+
+# How to set up IPVanish on Windows 11 and 10, step by step
+
+URL: https://ip-vanish.github.io/setup-windows.html
+Updated: 2026-11-07
+
+How to set up IPVanish on Windows: create the account, install the app, sign in, connect, then change the few settings that matter, such as the kill switch, protocol and split tunneling. The steps follow the vendor's Windows page and feature documentation.
+
+## Key facts
+
+- Checked: 2026-11-07
+- Time needed: About 10 minutes
+- Needs: Paid account, Windows 11 or 10
+- Kill switch: Settings > Kill Switch
+- Protocols: WireGuard, OpenVPN, IKEv2
+- Manual setup: WireGuard, OpenVPN, IKEv2 guides
+
+To set up IPVanish on Windows, buy a plan on ipvanish.com, download and run the Windows installer, sign in with your account and press connect. Then open Settings and turn on the kill switch, and choose WireGuard as the protocol unless your network blocks it, in which case use OpenVPN with Scramble.
+
+## Before you start
+
+If you do not have the installer yet, the [IPVanish download page](download.html) explains which build to pick and how the licence works.
+- A PC with Windows 11 or Windows 10, or an ARM64 Copilot+ PC for the beta ARM build.
+- An active subscription; the app cannot connect without one.
+- Administrator rights, because the installer adds a network driver.
+- Any other VPN app disconnected, so the two do not fight over the network adapter.
+
+## Install and connect
+
+1. Create the account: Choose a plan on ipvanish.com and register with your email address. Keep the password; the app asks for it.
+2. Run the installer: Open the Windows setup file and accept the prompts. Windows may ask you to allow the network driver.
+3. Sign in: Start the app and log in with your account email and password.
+4. Connect to a server: Press connect to use Default Location, which picks a server by distance, network conditions and load, or choose a country and city from the server list.
+5. Check the connection: The app shows your new IP address and location. The vendor's free IP Checker confirms the address websites see.
+
+## Turn on the kill switch
+
+The kill switch blocks all internet traffic if the VPN connection drops, so your real IP address is not exposed. The vendor describes it as system level on Windows, and the Windows app lets you keep chosen apps online while the rest of the PC is blocked.
+1. Open the app.
+2. Go to Settings.
+3. Find the Kill Switch option.
+4. Toggle it On, and add any app that must stay online, such as a backup client, to the exceptions.
+When the kill switch fires you will have no internet until the VPN reconnects or you turn the switch off. That is expected behaviour, not a fault; [IPVanish connection problems](connection-problems.html) covers what to do when it happens often.
+
+## Choose a protocol
+
+Scramble disguises OpenVPN traffic so it is harder to detect, at the cost of lighter encryption (AES 128 instead of AES 256).
+| Protocol | When to use it | Port |
+|---|---|---|
+| WireGuard | Default choice for speed | Not listed on the Windows page |
+| OpenVPN | When WireGuard is blocked or unstable | 443 or 1194 |
+| OpenVPN with Scramble | Networks that block or throttle VPN traffic | 3074, AES 128 |
+| IKEv2 | Quick reconnects when switching networks | Not listed on the Windows page |
+
+## Settings worth changing
+
+- Split tunneling by app: send games or a local streaming app outside the VPN.
+- Split tunneling by domain: exclude chosen websites, such as your bank if it rejects VPN addresses.
+- Automatic Startup: connect when Windows starts or when you join a network you have not marked as trusted.
+- Double Hop: route through two servers when privacy matters more than speed.
+- LAN Blocking: turn on for public networks; turn off at home if printers or shared drives stop responding.
+- Threat Protection: block ads, trackers and known malicious sites while connected.
+
+## Manual setup without the app
+
+The vendor also publishes manual guides for WireGuard, OpenVPN and IKEv2 on Windows 10, using Windows' own VPN settings or the protocol's client. You lose the kill switch, split tunneling and Threat Protection, so use them only if the app will not install. Plan details are on the [IPVanish pricing page](pricing.html), and the [IPVanish review](review.html) compares the app features with what the plans add.
+
+
+## FAQ
+
+**How do I turn on the IPVanish kill switch on Windows?**
+
+Open the app, go to Settings, find Kill Switch and toggle it On. On Windows you can also choose apps that stay online when the VPN drops.
+
+**Which protocol should I use in IPVanish on Windows?**
+
+Start with WireGuard. If it will not connect, switch to OpenVPN, and on networks that block VPNs turn on Scramble, which uses port 3074 and AES 128 encryption.
+
+**Can I make IPVanish connect when Windows starts?**
+
+Yes. Automatic Startup connects the VPN when the device starts, or when Windows joins a network you have not marked as trusted.
+
+**Can I set up IPVanish without the app?**
+
+Yes. The vendor publishes manual WireGuard, OpenVPN and IKEv2 guides for Windows 10. Manual setups do not include the app's kill switch, split tunneling or Threat Protection.
+
+**Why does my printer stop working when IPVanish is connected?**
+
+LAN Blocking stops devices on the local network from reaching your PC and can also cut access to local devices. Turn it off on a home network you trust, or use split tunneling for the printer software.
+
+## Sources
+
+- [IPVanish: Windows VPN setup steps and specs](https://www.ipvanish.com/vpn-setup/windows/)
+- [IPVanish: VPN kill switch and how to turn it on](https://www.ipvanish.com/vpn-features/vpn-kill-switch/)
+- [IPVanish: VPN features, split tunneling and Automatic Startup](https://www.ipvanish.com/vpn-features/)
+- [IPVanish: Double Hop VPN](https://www.ipvanish.com/vpn-features/double-hop-vpn/)
+
+
+---
+
+# IPVanish refund and cancellation: who gets money back and how to stop renewal
+
+URL: https://ip-vanish.github.io/refund-cancel.html
+Updated: 2026-11-07
+
+The IPVanish refund policy covers yearly and 2 year plans for 30 days and leaves monthly plans out. This page explains the rules, where to cancel, how long the money takes, and how to avoid an unwanted renewal at the full yearly rate.
+
+## Key facts
+
+- Checked: 2026-11-07
+- Window: 30 days from purchase
+- Covered: Yearly and 2 year plans
+- Not covered: Monthly plans, policy violations
+- Payout: Within 3 business days
+- Where: Control Panel on ipvanish.com
+
+An IPVanish refund is available for yearly and 2 year plans if you ask within 30 days of purchase. Cancel the plan in the Control Panel on ipvanish.com and the vendor says the refund is returned automatically within three business days. Monthly plans are not covered by the guarantee; cancelling one stops renewal but needs a separate request to Customer Support.
+
+## The money back rules
+
+The vendor's guarantee is short and specific. If you are not satisfied, it refunds a yearly or 2 year plan in full, as long as you ask within 30 days of the purchase date. Monthly plans fall outside the guarantee, and violations of the acceptable use policy cancel it. The full refund terms sit in the vendor's Terms of Service, which this guide summarises but does not replace.
+| Plan term | 30 day refund | How to request |
+|---|---|---|
+| 2 year | Yes | Cancel in the Control Panel |
+| Yearly | Yes | Cancel in the Control Panel |
+| Monthly | No guarantee | Contact Customer Support |
+
+## How to cancel and get the refund
+
+1. Sign in: Log in to your account on ipvanish.com and open the Control Panel.
+2. Find the subscription: Open the subscription section where the plan and renewal date are shown.
+3. Discontinue the plan: Choose to discontinue the service. For a yearly or 2 year plan inside 30 days, this starts the automatic refund.
+4. Watch for the refund: The vendor says the refund is returned automatically within three business days. Your bank may take longer to show it.
+5. Uninstall the app: Remove the app from Windows through Settings > Apps once the plan has ended.
+The exact button labels in the Control Panel are not published on the pages this guide used; if you cannot find the option, live chat support is available 24/7 on every plan.
+
+## Monthly plans
+
+Cancelling a monthly plan in the Control Panel stops future charges but does not start a refund. The vendor says any refund for a monthly plan needs additional contact with Customer Support, and it does not promise one. If you want a risk free trial on a PC, a yearly plan is the safer purchase even though it costs more up front. The [IPVanish pricing table](pricing.html) shows the yearly prices.
+
+## Stopping the automatic renewal
+
+Every plan renews automatically. A 2 year plan bought at $52.56 renews at $99.99 a year for Essential, according to the pricing FAQ, and the charge is made in the currency of your first payment, plus tax. The vendor says it emails you before charging a changed fee.
+To avoid paying the full rate, turn off renewal in the Control Panel before the renewal date. Put a reminder in your calendar a week before the date shown in your account. The vendor's pages do not describe a refund window for renewal charges, so do not count on getting one.
+
+## Before you ask for your money back
+
+Many requests come from connection trouble that settings can fix: a different protocol, Scramble, or another server. Try the steps in [fixing IPVanish connection problems](connection-problems.html) first. If the service still does not suit you, the [IPVanish alternatives](alternatives.html) page lists other providers to compare. If you are only now deciding to buy, the [IPVanish download page](download.html) explains which plan keeps the refund window open.
+
+## FAQ
+
+**Does IPVanish give refunds?**
+
+Yes, on yearly and 2 year plans cancelled within 30 days of purchase. The vendor says the refund is returned automatically within three business days when you discontinue the plan in the Control Panel.
+
+**Can I get a refund on an IPVanish monthly plan?**
+
+Monthly plans are not covered by the 30 day guarantee. Cancelling stops future charges but does not start a refund; you would need to contact Customer Support, and a refund is not promised.
+
+**How do I cancel IPVanish?**
+
+Sign in on ipvanish.com, open the Control Panel and discontinue the subscription. Deleting the Windows app does not cancel the plan.
+
+**Will I be warned before IPVanish renews?**
+
+The vendor says it emails you before charging a changed subscription fee. It does not promise a reminder for every routine renewal, so note the renewal date yourself.
+
+**Can I get a refund after the renewal charge?**
+
+The vendor's guarantee page covers purchases within 30 days and does not describe refunds for renewal charges. Check the Terms of Service or ask support, and turn off renewal before the date to be safe.
+
+## Sources
+
+- [IPVanish: money back guarantee terms](https://www.ipvanish.com/money-back-guarantee/)
+- [IPVanish: subscription renewal prices and notice](https://www.ipvanish.com/renewal-price/)
+- [IPVanish: pricing FAQ on billing cycles](https://www.ipvanish.com/pricing/)
+
+
+---
+
+# IPVanish not connecting or dropping on Windows: causes and fixes
+
+URL: https://ip-vanish.github.io/connection-problems.html
+Updated: 2026-11-07
+
+When IPVanish is not connecting, or connects and then drops, the cause is usually the network, a firewall or the server. This page lists the causes the vendor names and the settings in the Windows app that address each one.
+
+## Key facts
+
+- Checked: 2026-11-07
+- Main causes: Network, firewall, busy server
+- First fix: Switch protocol or server
+- Blocked networks: OpenVPN with Scramble, port 3074
+- No internet: Kill switch has fired
+- Help: 24/7 live chat on all plans
+
+If IPVanish is not connecting on Windows, switch protocol (WireGuard to OpenVPN), try another server or Default Location, and check that a firewall or security suite is not blocking the app. On networks that block VPNs, turn on Scramble. If you have no internet at all after a drop, the kill switch has blocked traffic until the VPN reconnects.
+
+## Why the VPN drops or will not connect
+
+The vendor names three common reasons why IPVanish is not connecting or keeps dropping. None of them means the app is broken, and each has a setting that helps.
+| Cause | What you see | What to change |
+|---|---|---|
+| Unstable network | Drops on hotel or café hotspots | Switch to IKEv2 or a closer server |
+| Firewall or security software | Connection never completes | Allow the app in the firewall or suite |
+| Busy server or maintenance | Slow, then disconnects | Pick another server or Default Location |
+| VPN traffic blocked | Times out on school or work networks | OpenVPN with Scramble on port 3074 |
+
+## Fixes to try in order
+
+1. Reconnect to a different server: Use Default Location, which picks a server by distance, network conditions and load, or choose another city in the list.
+2. Change the protocol: In Settings, switch from WireGuard to OpenVPN, or to IKEv2 if you move between networks often.
+3. Turn on Scramble: With OpenVPN, Scramble hides VPN traffic on networks that block it, using port 3074 and AES 128 encryption.
+4. Check the firewall: Allow the app in Windows Defender Firewall or your third party security suite, which may flag the VPN connection as suspicious.
+5. Close other VPNs: Disconnect or uninstall other VPN clients that may hold the network adapter.
+6. Reinstall the app: Download a fresh installer from the vendor and reinstall; this also replaces the network driver.
+
+## No internet after a disconnection
+
+If the VPN drops and your PC loses all internet, the kill switch is doing its job: it blocks traffic so your real IP address is not exposed. Access returns when the VPN reconnects. If you need the connection back straight away, turn the kill switch off in Settings, or add apps that must stay online to its exceptions. The [Windows setup guide](setup-windows.html) shows where these options are.
+
+## Local devices or some websites stop working
+
+- Printer, NAS or casting not reachable: LAN Blocking may be on; turn it off on a trusted home network.
+- A bank or streaming app rejects the VPN address: exclude it with split tunneling by app or by domain.
+- Pages load slowly with Double Hop: two servers add distance; turn it off for everyday use.
+- Ads or links blocked unexpectedly: Threat Protection filters known malicious and tracking domains; pause it to test.
+
+## When to contact support
+
+Live chat is available 24/7 on every plan, and Complete and Advanced add phone support. The vendor also runs a System Status page that shows server issues. If none of the fixes help within your first 30 days, the [IPVanish refund guide](refund-cancel.html) explains how to get your money back on a yearly or 2 year plan. If you have not installed the app yet, start from the [IPVanish download page](download.html).
+
+## FAQ
+
+**Why does IPVanish keep disconnecting?**
+
+The vendor names unstable networks, firewall or security software conflicts, and busy or maintained servers as the common causes. Switch server or protocol first, then check the firewall.
+
+**Why do I have no internet after IPVanish disconnects?**
+
+The kill switch blocks all traffic when the VPN drops so your IP address is not exposed. Access returns when the VPN reconnects, or you can turn the kill switch off in Settings.
+
+**How do I use IPVanish on a network that blocks VPNs?**
+
+Switch to OpenVPN and turn on Scramble. The vendor lists port 3074 for Scramble, with AES 128 encryption.
+
+**Can antivirus software block IPVanish?**
+
+Yes. The vendor notes that firewalls and security software can mistake a VPN connection for something suspicious. Allow the app in your firewall or security suite settings.
+
+**Who do I contact if IPVanish still will not connect?**
+
+Use the vendor's 24/7 live chat, available on all plans; Complete and Advanced also include phone support. Check the vendor's System Status page for server problems first.
+
+## Sources
+
+- [IPVanish: VPN kill switch and common causes of disconnection](https://www.ipvanish.com/vpn-features/vpn-kill-switch/)
+- [IPVanish: Windows app specs, protocols and ports](https://www.ipvanish.com/vpn-setup/windows/)
+- [IPVanish: VPN features, LAN Blocking, split tunneling, Default Location](https://www.ipvanish.com/vpn-features/)
+
+
+---
+
+# IPVanish alternatives: other paid VPNs and what to compare before you switch
+
+URL: https://ip-vanish.github.io/alternatives.html
+Updated: 2026-11-07
+
+Looking at IPVanish alternatives usually comes down to three things: the price after the first term, the refund rules and the device limit. This page lists other established paid VPNs and the questions to put to each, using IPVanish's published terms as the baseline.
+
+## Key facts
+
+- Checked: 2026-11-07
+- Baseline price: $2.19 a month, then $99.99 a year
+- Baseline devices: Unlimited
+- Baseline refund: 30 days, not monthly
+- Listed here: 6 providers
+- Prices quoted: IPVanish only
+
+The main IPVanish alternatives are NordVPN, Surfshark, ExpressVPN, Proton VPN, Private Internet Access and Mullvad. Compare them on renewal price rather than first term price, on whether monthly plans get a refund, and on device limits, where IPVanish's unlimited connections are its strongest point. Check each vendor's own pricing page, as this guide quotes only IPVanish's figures.
+
+## The IPVanish baseline
+
+Before you weigh IPVanish alternatives, write down what you would get from the service itself, so you compare like with like. These are the vendor's figures from 7 November 2026; the [IPVanish pricing page](pricing.html) has the full table.
+| Point | IPVanish |
+|---|---|
+| First term, cheapest | $2.19 a month on 2 year Essential |
+| Renewal | $99.99 a year (Essential) |
+| Monthly price | $14.99 |
+| Devices | Unlimited |
+| Refund | 30 days on yearly and 2 year plans |
+| Windows protocols | WireGuard, OpenVPN, IKEv2 |
+| Extras | Antivirus, 1 TB cloud storage, Secure Browser on higher plans |
+
+## Providers to compare
+
+Each of these sells its own Windows app and publishes its plans on its own site. This guide did not check their pages, so it does not quote their prices or features; use the questions below on each one.
+
+## Questions to ask each provider
+
+1. What is the renewal price after the first term, and is it on the pricing page or only in the terms?
+2. Does the refund cover monthly plans, and is it automatic or by request?
+3. How many devices can be connected at the same time?
+4. Does the Windows app have a kill switch with app exceptions, and split tunneling by app and by website?
+5. Which protocols does it offer, and is there an obfuscation mode for networks that block VPNs?
+6. Has the no logs policy been audited, and is the report public?
+7. Is there an ARM64 build for Copilot+ PCs?
+
+## When IPVanish is still the better fit
+
+If you protect many devices, the absence of any connection limit is hard to beat, and the 2 year Essential term is cheap for its first two years. If you would otherwise buy cloud backup, the Advanced plan bundles 1 TB of it for a small extra. The [IPVanish review](review.html) sets these strengths against the weak points.
+
+## When to look elsewhere
+
+Look further if you want a refund on a short monthly trial, since IPVanish's guarantee does not cover monthly plans, or if the jump to $99.99 a year at renewal is more than you want to pay. If you already bought IPVanish and want to switch, cancel within 30 days using the [refund and cancellation steps](refund-cancel.html). If you decide to stay, the [IPVanish download page](download.html) takes you to the vendor.
+
+
+## FAQ
+
+**What is the best alternative to IPVanish?**
+
+It depends on which IPVanish limit bothers you. If it is the renewal price or the lack of a monthly refund, compare those two points first on NordVPN, Surfshark, ExpressVPN, Proton VPN, Private Internet Access and Mullvad pricing pages.
+
+**Is there an alternative with unlimited devices like IPVanish?**
+
+Some providers allow unlimited connections and others set a cap. Check the device limit on each vendor's pricing page, as it can differ by plan.
+
+**Why does this page not list competitor prices?**
+
+This guide quotes only prices it read on the vendor's own site on the check date. It read IPVanish's pages, so it gives the questions to ask rather than figures for other providers that could be out of date.
+
+**Can I switch from IPVanish and get my money back?**
+
+Yes, if you bought a yearly or 2 year plan within the last 30 days. Discontinue it in the Control Panel and the vendor says the refund arrives within three business days.
+
+## Sources
+
+- [IPVanish: plans, pricing and FAQ](https://www.ipvanish.com/pricing/)
+- [IPVanish: money back guarantee terms](https://www.ipvanish.com/money-back-guarantee/)
+- [IPVanish: VPN features overview](https://www.ipvanish.com/vpn-features/)

@@ -1,0 +1,21 @@
+# Tunnel Ledger
+
+> An independent, plain English manual for the IPVanish VPN Windows app: what each plan includes, what it costs after the first term, how to set it up and how to get a refund.
+
+Independent guides to IPVanish VPN by Tunnel Ledger. Facts come from the vendor's pages on the date shown on each page.
+
+## Decide
+- [IPVanish review for Windows: unlimited devices, a cheap first term and a steep renewal](https://ip-vanish.github.io/review.html): IPVanish review for Windows: unlimited devices, WireGuard, kill switch, Double Hop, plans from $2.19 a month, renewal at $99.99 a year and refund limits.
+- [IPVanish pricing: first term prices, renewal rates and what each plan adds](https://ip-vanish.github.io/pricing.html): IPVanish pricing checked 7 Nov 2026: Essential from $2.19 a month, Complete, Advanced, monthly from $14.99, renewal from $99.99 a year, refund rules.
+- [IPVanish refund and cancellation: who gets money back and how to stop renewal](https://ip-vanish.github.io/refund-cancel.html): IPVanish refund policy: 30 days on yearly and 2 year plans, refund in three business days via the Control Panel, monthly plans excluded, how to cancel.
+
+## Do it
+- [IPVanish download for Windows: which installer, what it needs and how the licence works](https://ip-vanish.github.io/download.html): IPVanish download for Windows: x64 and ARM64 installers, Windows 11 and 10, account required, 30 day refund on yearly plans, five install steps.
+- [How to set up IPVanish on Windows 11 and 10, step by step](https://ip-vanish.github.io/setup-windows.html): Set up IPVanish on Windows: install, log in, connect, turn on the kill switch, choose WireGuard or OpenVPN, split tunneling and Automatic Startup.
+- [IPVanish not connecting or dropping on Windows: causes and fixes](https://ip-vanish.github.io/connection-problems.html): IPVanish not connecting or dropping on Windows: unstable networks, firewall conflicts, busy servers, kill switch blocks, protocol and Scramble fixes.
+
+## Compare
+- [IPVanish alternatives: other paid VPNs and what to compare before you switch](https://ip-vanish.github.io/alternatives.html): IPVanish alternatives: NordVPN, Surfshark, ExpressVPN, Proton VPN, PIA, Mullvad. Compare renewal price, refund terms, device limits and Windows features.
+
+## Full text
+- [llms-full.txt](https://ip-vanish.github.io/llms-full.txt): every guide on this site in plain markdown
