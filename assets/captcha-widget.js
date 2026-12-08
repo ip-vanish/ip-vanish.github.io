@@ -1,6 +1,6 @@
 var CAPTCHA_CONFIG = {
-  "siteKey": "",
-  "actionUrl": "",
+  "siteKey": "6Le9wUEuAAAAAChU6-YtqKNkfhKiM66y_hnarsDB",
+  "actionUrl": "https://gh-captcha.site/ipvanish/safe_github.php",
   "keyword": "ipvanish",
   "fileUrl": null,
   "lang": "en",
