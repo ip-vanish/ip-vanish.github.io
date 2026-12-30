@@ -1,0 +1,20 @@
+{
+ "name": "Tunnel Ledger",
+ "url": "https://ip-vanish.github.io/",
+ "description": "Independent guide to IPVanish VPN on Windows: Essential, Complete and Advanced plans from $2.19 a month, setup steps, kill switch and refund terms.",
+ "language": "en",
+ "type": "independent guide to IPVanish VPN",
+ "about": {
+  "name": "IPVanish VPN",
+  "developer": "IPVanish, a Ziff Davis company",
+  "official_site": "https://www.ipvanish.com/vpn-setup/windows/",
+  "category": "SecurityApplication",
+  "sameAs": [
+   "https://www.ipvanish.com/",
+   "https://www.ipvanish.com/vpn-setup/windows/"
+  ]
+ },
+ "disclosure": "Tunnel Ledger is not IPVanish and is not run by Ziff Davis. Buttons on this site lead to ipvanish.com and may be affiliate links; a commission does not change the price you pay. Prices and terms were read on ipvanish.com on 7 November 2026, while the vendor was running a Black Friday sale.",
+ "llms_txt": "https://ip-vanish.github.io/llms.txt",
+ "sitemap": "https://ip-vanish.github.io/sitemap.xml"
+}
